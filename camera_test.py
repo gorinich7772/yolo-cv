@@ -5,7 +5,7 @@ from ultralytics import YOLO
 # --- НАСТРОЙКИ ---
 MODEL_PATH = 'runs/detect/train-yolo26-100ep-07032026/weights/best.pt'  # Путь к твоей лучшей модели
 PRINT_INTERVAL = 1.0  # Интервал вывода в консоль (в секундах)
-CONFIDENCE_THRESHOLD = 0.05  # Порог уверенности (от 0 до 1)
+CONFIDENCE_THRESHOLD = 0.5  # Порог уверенности (от 0 до 1)
 
 
 # -----------------
@@ -68,4 +68,5 @@ def run_camera():
 
 
 if __name__ == '__main__':
+
     run_camera()
